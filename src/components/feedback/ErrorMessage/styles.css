@@ -1,0 +1,58 @@
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #fff5f5;
+  border: 1px solid #e74c3c;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-message__text {
+  color: #e74c3c;
+  font-size: 14px;
+  flex: 1;
+}
+
+.error-message__close {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  outline: none;
+  flex-shrink: 0;
+}
+
+.error-message__close:hover {
+  background-color: rgba(231, 76, 60, 0.1);
+  border-radius: 4px;
+}
+
+.error-message__close:focus-visible {
+  outline: 2px solid #e74c3c;
+  outline-offset: 2px;
+}
+

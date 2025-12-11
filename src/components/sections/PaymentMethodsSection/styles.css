@@ -1,0 +1,198 @@
+.payment-methods-section {
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.payment-methods-section__title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #b8bec5;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.payment-methods-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  position: relative;
+}
+
+.payment-methods-section__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #c8d5e5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  outline: none;
+  min-height: 100px;
+  color: #7a8a9a;
+  position: relative;
+}
+
+.payment-methods-section__item:hover {
+  background-color: #b8c9dc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.payment-methods-section__item:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(108, 92, 231, 0.1);
+}
+
+.payment-methods-section__item--active {
+  background-color: #926296;
+  color: #fff;
+}
+
+.payment-methods-section__item--active::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 12px solid #926296;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.payment-methods-section__item--active:hover {
+  background-color: #7d5380;
+}
+
+.payment-methods-section__item--active:hover::after {
+  border-top-color: #7d5380;
+}
+
+.payment-methods-section__icon {
+  font-size: 32px;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+  transition: transform 0.2s ease;
+}
+
+.payment-methods-section__item:hover .payment-methods-section__icon {
+  transform: scale(1.1);
+}
+
+.payment-methods-section__item--active .payment-methods-section__icon {
+  color: #fff;
+}
+
+.payment-methods-section__item:not(.payment-methods-section__item--active) .payment-methods-section__icon {
+  color: #7a8a9a;
+}
+
+.payment-methods-section__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: inherit;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.payment-methods-section__item:focus-visible {
+  outline: 2px solid #926296;
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .payment-methods-section__title {
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .payment-methods-section__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .payment-methods-section__item {
+    min-height: 90px;
+    padding: 16px 12px;
+  }
+
+  .payment-methods-section__icon {
+    font-size: 28px;
+  }
+
+  .payment-methods-section__label {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 700px) {
+  .payment-methods-section {
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .payment-methods-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .payment-methods-section__item {
+    min-height: 75px;
+    padding: 12px 8px;
+  }
+
+  .payment-methods-section__icon {
+    font-size: 24px;
+  }
+
+  .payment-methods-section__label {
+    font-size: 9px;
+  }
+
+  .payment-methods-section__item--active::after {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .payment-methods-section {
+    margin-bottom: 24px;
+  }
+
+  .payment-methods-section__title {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .payment-methods-section__grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .payment-methods-section__item {
+    min-height: 80px;
+    padding: 14px 12px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .payment-methods-section__icon {
+    font-size: 24px;
+  }
+
+  .payment-methods-section__label {
+    font-size: 10px;
+  }
+}
+

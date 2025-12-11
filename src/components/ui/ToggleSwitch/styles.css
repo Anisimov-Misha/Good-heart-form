@@ -1,0 +1,74 @@
+.toggle-switch {
+  display: flex;
+  gap: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #363c5c;
+  width: fit-content;
+  margin: 0 auto 20px;
+}
+
+.toggle-switch__button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  background-color: #fff;
+  color: #363c5c;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  border-right: 1px solid #363c5c;
+  position: relative;
+}
+
+.toggle-switch__button:last-child {
+  border-right: none;
+}
+
+.toggle-switch__button:hover:not(.toggle-switch__button--active) {
+  background-color: #f0f3f9;
+  color: #363c5c;
+}
+
+.toggle-switch__button:active:not(.toggle-switch__button--active) {
+  background-color: #e8ecf4;
+  color: #2d3249;
+}
+
+.toggle-switch__button--active {
+  background-color: #363c5c;
+  color: #fff;
+}
+
+.toggle-switch__button--active:hover {
+  background-color: #2d3249;
+  color: #fff;
+}
+
+.toggle-switch__button:focus-visible {
+  outline: 2px solid #363c5c;
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .toggle-switch {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .toggle-switch__button {
+    flex: 1;
+    padding: 10px 16px;
+    font-size: 14px;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@media (max-width: 480px) {
+  .toggle-switch__button {
+    padding: 12px 12px;
+    font-size: 13px;
+  }
+}
+

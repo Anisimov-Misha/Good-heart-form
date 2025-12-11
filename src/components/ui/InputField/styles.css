@@ -1,0 +1,72 @@
+.input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.input-field--full-width {
+  width: 100%;
+}
+
+.input-field__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #8a8c8f;
+  margin-bottom: 4px;
+}
+
+.input-field__input {
+  width: 100%;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f4f6fc;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input-field__input:focus {
+  background-color: #f4f6fc;
+  box-shadow: 0 0 0 3px rgba(54, 60, 92, 0.1);
+}
+
+.input-field__input:hover:not(:focus) {
+  background-color: #f4f6fc;
+}
+
+.input-field__input--error {
+  background-color: #fff5f5;
+}
+
+.input-field__input--error:focus {
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.input-field__error {
+  font-size: 12px;
+  color: #e74c3c;
+  margin-top: -4px;
+}
+
+@media (max-width: 768px) {
+  .input-field__input {
+    font-size: 16px;
+    padding: 14px 16px;
+    -webkit-appearance: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .input-field__label {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .input-field__input {
+    padding: 12px 14px;
+    font-size: 16px;
+  }
+}
+

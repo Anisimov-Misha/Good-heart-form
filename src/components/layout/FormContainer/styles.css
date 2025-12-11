@@ -1,0 +1,42 @@
+.form-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.form-container__title {
+  font-size: 48px;
+  font-weight: 900;
+  color: #363c5c;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-container__content {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    padding: 16px;
+  }
+
+  .form-container__title {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 12px;
+  }
+
+  .form-container__title {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+}
+

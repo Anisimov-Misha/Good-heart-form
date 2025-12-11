@@ -1,0 +1,72 @@
+.personal-info-form {
+  width: 100%;
+}
+
+.personal-info-form__columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25%;
+}
+
+.personal-info-form__column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.personal-info-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.personal-info-form__row:has(.input-field--full-width) {
+  grid-template-columns: 1fr;
+}
+
+.personal-info-form__company-field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.personal-info-form__logo-link {
+  position: absolute;
+  font-weight: 700;
+  right: -90px;
+  top: 44px;
+  font-size: 14px;
+  color: #a2c2dd;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.personal-info-form__logo-link:hover {
+  color: #8bb3d1;
+}
+
+.personal-info-form__logo-link:focus-visible {
+  outline: 2px solid #a2c2dd;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .personal-info-form__columns {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .personal-info-form__row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .personal-info-form__logo-link {
+    position: static;
+    margin-top: -8px;
+  }
+}
+
